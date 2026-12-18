@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cossio Ingenieros</title>
+<meta name="claude:search" content="Sitio web de Cossio Ingenieros, una empresa colombiana que hace software para pymes, contadores y juegos móviles. Presenta sus herramientas: facturación electrónica desde Excel, simulador de renta, consulta de terceros en el RUES, aplicaciones a la medida y el juego Tubitos. Fondo azul oscuro con el logo de la marca y datos de contacto.">
+<meta name="description" content="Software a la medida para pymes y contadores en Colombia: facturación electrónica desde Excel, simulador de renta, consulta de terceros en el RUES y aplicaciones a la medida. Creadores del juego Tubitos.">
+<link rel="icon" href="img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--navy:#031c4c;--blue:#0b5cbf;--sky:#168ceb;--cyan:#18cbf9;--bg:light-dark(#f4f8fc,#061428);--card:light-dark(#fff,#0c2142);--ink:light-dark(#0c1b33,#e8f0fb);--soft:light-dark(#4d5f7a,#9fb3cf);--line:light-dark(#dbe5f1,#1b3560)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+h1,h2,h3{line-height:1.08;margin:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--navy);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
+.nav b{font-weight:800;letter-spacing:.3px}
+.nav nav{display:flex;gap:18px;flex-wrap:wrap;font-weight:600;font-size:15px}
+.nav nav a{text-decoration:none;opacity:.85}.nav nav a:hover{opacity:1}
+.hero{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center;padding:40px 0 70px}
+.hero h1{font-size:clamp(34px,5vw,52px);font-weight:800}
+.hero p{color:#b9cbe6;font-size:19px;max-width:34em;margin:18px 0 26px}
+.hero img{width:100%;max-width:380px;justify-self:center;filter:drop-shadow(0 18px 40px rgba(24,203,249,.25))}
+.btn{display:inline-block;background:var(--cyan);color:var(--navy);font-weight:800;text-decoration:none;padding:13px 24px;border-radius:12px;min-height:44px}
+.btn.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.35);margin-left:8px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:10px}.hero img{max-width:230px;grid-row:1}.nav nav{display:none}.btn.alt{margin:10px 0 0}}
+</style>
+<header class="top">
+ <div class="wrap nav"><b>Cossio Ingenieros</b><nav><a href="#herramientas">Herramientas</a><a href="#tubitos">Tubitos</a><a href="#contacto">Contacto</a></nav></div>
+ <div class="wrap hero">
+  <div>
+   <h1>Software que le quita trabajo manual a tu negocio</h1>
+   <p>Hacemos herramientas a la medida para pymes y contadores en Colombia. Lo que hoy haces a mano en Excel, convertido en un sistema que lo hace por ti, explicado en palabras sencillas.</p>
+   <a class="btn" href="#contacto">Hablemos de tu proyecto</a><a class="btn alt" href="#herramientas">Ver herramientas</a>
+  </div>
+  <img src="img/logo.webp" alt="Logo de Cossio Ingenieros" width="351" height="325">
+ </div>
+</header>
+
+<style>
+.sec{padding:70px 0}
+.sec h2{font-size:clamp(30px,4vw,42px);font-weight:800;margin-bottom:10px}
+.sec .lead{color:var(--soft);max-width:40em;margin:0 0 34px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card h3{font-size:21px;margin:12px 0 8px}
+.card p{margin:0;color:var(--soft);font-size:16px}
+.ico{width:48px;height:48px;border-radius:12px;background:linear-gradient(135deg,var(--sky),var(--blue));display:grid;place-items:center;color:#fff}
+.ico svg{width:26px;height:26px}
+</style>
+<section class="sec" id="herramientas">
+ <div class="wrap">
+  <h2>Herramientas</h2>
+  <p class="lead">Cada herramienta nace de una tarea repetitiva que alguien hacía a mano. Las instalamos, te capacitamos y te damos soporte.</p>
+  <div class="grid">
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v4h4M10 12h5M10 16h5"/></svg></div><h3>Del Excel a la factura</h3><p>Llenas tu planilla de siempre y las facturas electrónicas salen emitidas en Alegra, revisadas antes de enviar y sin duplicados.</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></div><h3>Simulador de renta</h3><p>Para contadores: subes la exógena de la DIAN y el simulador hace la depuración del formulario 210 con los topes de ley vigentes.</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></div><h3>Consulta de terceros en el RUES</h3><p>Pegas una lista de NIT y en segundos sabes cuáles empresas están activas, canceladas o sin renovar, y si el dígito de verificación cuadra.</p></article>
+   <article class="card"><div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M13.5 4l-3 16"/></svg></div><h3>Aplicaciones a la medida</h3><p>Si tu proceso no encaja en ningún programa, lo construimos: formularios, seguimientos, reportes y tableros para tu operación.</p></article>
+  </div>
+ </div>
+</section>
+
+<style>
+.game{background:#0b3b4a;color:#fffaf0}
+.game .lead{color:#a9d6dd}
+.gwrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:40px;align-items:center}
+.gtitle{display:flex;align-items:center;gap:16px;margin-bottom:12px}
+.gtitle img{width:72px;height:72px;border-radius:18px}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.shots img{flex:none;width:min(42vw,190px);aspect-ratio:9/16;border-radius:18px;scroll-snap-align:start;box-shadow:0 12px 30px rgba(0,0,0,.35)}
+.game ul{margin:0 0 26px;padding-left:20px;color:#d7eef1}
+.soon{display:inline-block;background:#ffd23f;color:#3a2a00;font-weight:800;padding:12px 22px;border-radius:12px}
+.game a.mini{color:#a9d6dd;font-size:15px;margin-left:14px}
+@media(max-width:760px){.gwrap{grid-template-columns:1fr}}
+</style>
+<section class="sec game" id="tubitos">
+ <div class="wrap gwrap">
+  <div>
+   <div class="gtitle"><img src="img/tubitos.png" alt="Ícono de Tubitos" width="72" height="72"><h2>Tubitos</h2></div>
+   <p class="lead">Nuestro primer juego: pasa las bolitas de tubo en tubo hasta que cada uno quede de un solo color. Apto para toda la familia.</p>
+   <ul><li>Niveles infinitos, todos con solución comprobada</li><li>Niveles fáciles y difíciles que se alternan</li><li>Modo de figuras para jugadores con daltonismo</li><li>En español y en inglés, y funciona sin internet</li></ul>
+   <span class="soon">Muy pronto en Google Play</span><a class="mini" href="tubitos/">Más sobre Tubitos</a>
+  </div>
+  <div class="shots" aria-label="Capturas de Tubitos">
+   <img src="img/tubitos_1.webp" alt="Pantalla de inicio de Tubitos" loading="lazy">
+   <img src="img/tubitos_2.webp" alt="Un nivel de Tubitos en juego" loading="lazy">
+   <img src="img/tubitos_3.webp" alt="Aviso de nivel muy difícil en Tubitos" loading="lazy">
+  </div>
+ </div>
+</section>
+
+<style>
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px}
+.contact .card b{display:block;font-size:22px;margin-top:6px;overflow-wrap:anywhere}
+.contact .card span{color:var(--soft);font-size:15px}
+</style>
+<section class="sec" id="contacto">
+ <div class="wrap">
+  <h2>Hablemos de tu proyecto</h2>
+  <p class="lead">Cuéntanos qué tarea te está quitando tiempo y te decimos cómo la resolveríamos. Sin tecnicismos.</p>
+  <div class="contact">
+   <a class="card" href="tel:+573115731128" style="text-decoration:none"><span>Teléfono</span><b>311 573 1128</b></a>
+   <a class="card" href="tel:+573155717593" style="text-decoration:none"><span>Teléfono</span><b>315 571 7593</b></a>
+   <a class="card" href="mailto:cossioingenieros474@gmail.com" style="text-decoration:none"><span>Correo</span><b>cossioingenieros474@gmail.com</b></a>
+  </div>
+ </div>
+</section>
+
+<style>
+footer{background:var(--navy);color:#b9cbe6;font-size:15px}
+footer .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding:26px 20px;flex-wrap:wrap}
+footer a{color:#fff}
+footer img{height:92px;width:auto}
+</style>
+<footer>
+ <div class="wrap">
+  <div>© 2026 Cossio Ingenieros · Colombia<br><a href="tubitos/privacidad.html">Política de privacidad de Tubitos</a></div>
+  <img src="img/logo.webp" alt="Cossio Ingenieros" width="99" height="92">
+ </div>
+</footer>
+</body>
+</html>
